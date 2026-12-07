@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap">
 <style>
-/* Layout: full-bleed globe on a night ground; map-label typography floats at the edges. Deliberately dark-only. */
+/* Layout: full-bleed globe on a starry sky; map-label typography floats at the edges. Deliberately dark-only. */
 :root {
   --ground: #0b1220;
   --ground-2: #16223a;
@@ -26,8 +26,7 @@ html, body { height: 100%; }
 [hidden] { display: none !important; }
 body {
   margin: 0;
-  background: radial-gradient(120% 90% at 50% 45%, var(--ground-2) 0%, var(--ground) 62%);
-  background-color: var(--ground);
+  background: #000 url("textures/stars.jpg") center / cover no-repeat fixed;
   color: var(--ink);
   font: 15px/1.45 var(--font-body);
   overflow: hidden;
@@ -62,10 +61,10 @@ body {
   text-transform: uppercase;
 }
 .title sup { font-size: 0.55em; color: var(--accent); margin-left: 0.08em; vertical-align: 0.7em; }
-.title:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+.title:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 0; }
 .about {
   padding: 12px 14px;
-  border-radius: 6px;
+  border-radius: 0;
   background: var(--panel);
   border: 1px solid var(--rule);
   border-left: 3px solid var(--accent);
@@ -95,7 +94,7 @@ body {
 .finder input {
   width: min(15rem, 52vw);
   padding: 9px 12px;
-  border-radius: 6px;
+  border-radius: 0;
   border: 1px solid var(--rule);
   background: var(--panel);
   color: var(--ink);
@@ -124,7 +123,7 @@ body {
   left: 0; top: 0;
   pointer-events: none;
   padding: 7px 12px 8px;
-  border-radius: 6px;
+  border-radius: 0;
   background: var(--panel);
   border: 1px solid var(--rule);
   border-left: 3px solid var(--accent);
